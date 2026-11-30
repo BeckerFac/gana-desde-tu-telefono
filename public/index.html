@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Genera entre 15 y 100 USD al mes con 1 hora al día</title>
-<meta name="description" content="Desde tu teléfono y con 6 mensajes al día que ya te damos listos. Sin inversión ni experiencia: solo 1 hora al día, con responsabilidad y constancia. Únete gratis al grupo de WhatsApp.">
-<meta property="og:title" content="Genera entre 15 y 100 USD al mes con 1 hora al día">
+<title>Genera entre 15 y 60 USD al mes con 1 hora al día</title>
+<meta name="description" content="Desde tu teléfono y con 3 mensajes al día que ya te damos listos. Sin inversión ni experiencia: solo 1 hora al día, con responsabilidad y constancia. Únete gratis al grupo de WhatsApp.">
+<meta property="og:title" content="Genera entre 15 y 60 USD al mes con 1 hora al día">
 <meta property="og:description" content="Desde tu teléfono, sin experiencia. Solo 1 hora al día con responsabilidad y constancia. Únete gratis al grupo.">
 <meta property="og:type" content="website">
 <meta property="og:image:width" content="1200">
@@ -72,37 +72,51 @@ h1{margin-top:12px;font-weight:800;font-size:clamp(40px, 11vw, 76px);line-height
 .cta-nota svg{width:17px;height:17px;fill:none;stroke:var(--amarillo);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 
 /* ---------- foto + telefono demo ---------- */
-.demo{position:relative;min-height:470px;display:flex;justify-content:flex-end;align-items:flex-start}
+.demo{position:relative;min-height:480px;display:flex;justify-content:flex-end;align-items:flex-start}
 .foto{position:absolute;left:0;top:6px;width:62%;height:380px;border-radius:26px;overflow:hidden;transform:rotate(-3deg);
   border:5px solid #fff;box-shadow:0 26px 40px -26px rgba(0,0,0,.7)}
 .foto img{width:100%;height:100%;object-fit:cover;object-position:40% 20%;display:block}
 .foto-chip{position:absolute;left:12px;top:12px;display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.94);color:var(--azul-osc);
   font-size:12.5px;font-weight:800;padding:6px 10px;border-radius:999px}
 .foto-chip i{width:8px;height:8px;border-radius:50%;background:var(--wa)}
-.tel-wrap{position:relative;z-index:1;width:231px;height:420px;margin-top:34px}
+.tel-wrap{position:relative;z-index:1;width:231px;height:436px;margin-top:34px}
 .tel{width:312px;background:var(--tinta);border-radius:40px;padding:11px;transform-origin:top left;transform:scale(.74) rotate(2.5deg);
   box-shadow:0 34px 50px -28px rgba(0,0,0,.85)}
-.pantalla{position:relative;background:#f3f5fb;border-radius:31px;overflow:hidden;min-height:470px;color:var(--tinta)}
-.app-top{background:var(--azul);color:#fff;padding:26px 18px 16px}
-.app-top .fila{display:flex;justify-content:space-between;align-items:center}
-.app-top .tt{font-size:18px;font-weight:800}
+.pantalla{position:relative;background:#efeae2;border-radius:31px;overflow:hidden;color:var(--tinta)}
+.app-top{background:var(--azul);color:#fff;padding:24px 18px 14px}
+.app-top .fila{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.app-top .tt{font-size:18px;font-weight:800;white-space:nowrap}
 .app-top .ej{font-size:11px;font-weight:800;background:rgba(255,255,255,.16);padding:3px 8px;border-radius:999px;letter-spacing:.4px}
-.prog{margin-top:12px;height:8px;border-radius:999px;background:rgba(255,255,255,.2);overflow:hidden}
-.prog i{display:block;height:100%;width:100%;background:var(--amarillo);border-radius:999px;transform-origin:left;transform:scaleX(0);transition:transform .5s ease}
-.cuenta{margin-top:8px;font-size:13px;font-weight:600;opacity:.9}
-.lista{list-style:none;padding:12px 12px 90px;display:flex;flex-direction:column;gap:9px}
-.lista li{display:flex;align-items:center;gap:11px;background:#fff;border-radius:16px;padding:11px 12px;box-shadow:0 1px 0 rgba(10,22,64,.06)}
-.av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:14px;color:#fff;flex:none}
+.prog{margin-top:12px;display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.prog i{height:7px;border-radius:999px;background:rgba(255,255,255,.2);position:relative;overflow:hidden}
+.prog i::after{content:"";position:absolute;inset:0;background:var(--amarillo);transform-origin:left;transform:scaleX(0);transition:transform .45s ease}
+.prog i.lleno::after{transform:scaleX(1)}
+.cuenta{display:flex;justify-content:space-between;margin-top:8px;font-size:12.5px;font-weight:600;opacity:.9}
+.lista{list-style:none;padding:12px 11px 0;display:flex;flex-direction:column;gap:9px}
+.lista li{background:#fff;border-radius:18px;padding:10px 11px;box-shadow:0 1px 0 rgba(10,22,64,.08);
+  outline:2px solid transparent;transition:outline-color .25s ease, transform .25s ease}
+.lista li.activo{outline-color:var(--amarillo);transform:scale(1.015)}
+.ct{display:flex;align-items:center;gap:10px}
+.av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13.5px;color:#fff;flex:none}
 .lista .txt{flex:1;min-width:0}
-.lista .txt b{display:block;font-size:15px}
-.lista .txt small{display:block;font-size:12.5px;color:var(--gris)}
-.estado{position:relative;width:76px;height:30px;flex:none}
+.lista .txt b{display:block;font-size:15px;line-height:1.2}
+.lista .txt small{display:block;font-size:12px;color:var(--gris)}
+.estado{position:relative;width:72px;height:28px;flex:none}
 .estado span{position:absolute;inset:0;display:grid;place-items:center;border-radius:999px;font-size:12.5px;font-weight:800;transition:opacity .3s ease, transform .3s ease}
 .estado .env{background:var(--wa);color:var(--wa-tinta)}
-.estado .ok{color:#1f7ae0;opacity:0;transform:scale(.8)}
+.lista li.activo .env{animation:toque .7s ease}
+.estado .ok{background:#e3effd;color:#1f6fd1;opacity:0;transform:scale(.8)}
 .lista li.hecho .env{opacity:0;transform:scale(.8)}
 .lista li.hecho .ok{opacity:1;transform:scale(1)}
-.toast{position:absolute;left:12px;right:12px;bottom:14px;display:flex;align-items:center;gap:11px;
+@keyframes toque{0%{transform:scale(1)}40%{transform:scale(.88)}100%{transform:scale(1)}}
+/* the ready-written message: draft until sent, then a WhatsApp outgoing bubble */
+.burbuja{margin:8px 0 0 22px;padding:7px 9px 6px 10px;border-radius:12px 12px 4px 12px;font-size:12.5px;line-height:1.36;
+  background:#f1f3f8;color:#39436a;border:1px dashed #c5cce0;transition:background-color .35s ease, border-color .35s ease, color .35s ease}
+.lista li.hecho .burbuja{background:#d9fdd3;border:1px solid #d9fdd3;color:#111b21}
+.meta{float:right;margin:5px 0 -3px 8px;display:inline-flex;align-items:center;gap:3px;font-size:10.5px;color:#667781;opacity:0;transition:opacity .3s ease}
+.vistos{width:16px;height:10px;fill:none;stroke:#53bdeb;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.lista li.hecho .meta{opacity:1}
+.toast{margin:12px 11px 0;display:flex;align-items:center;gap:11px;
   background:var(--tinta);color:#fff;border-radius:18px;padding:13px 14px;
   opacity:0;transform:translateY(24px);transition:opacity .4s ease, transform .4s ease}
 .toast.ver{opacity:1;transform:translateY(0)}
@@ -237,9 +251,9 @@ footer a{color:inherit}
   .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:40px}
   .cta-nota{justify-content:flex-start}
   .hero .cta{max-width:470px}
-  .demo{min-height:610px}
+  .demo{min-height:620px}
   .foto{width:58%;height:470px;top:20px}
-  .tel-wrap{width:312px;height:574px;margin-top:0}
+  .tel-wrap{width:312px;height:590px;margin-top:0}
   .tel{transform:rotate(2.5deg)}
   .pasos{grid-template-columns:repeat(4,1fr)}
   .pasos li{padding:84px 22px 26px}
@@ -282,8 +296,8 @@ footer a{color:inherit}
   <div class="cont hero-grid">
     <div>
       <span class="lugar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11A6.5 6.5 0 0 1 18.5 10c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Desde Caracas, Maracaibo, Valencia o donde estés</span>
-      <h1>¡Genera entre <span class="monto">15 y 100 USD</span> al mes con solo <span class="hora">1 hora al día</span>!</h1>
-      <p class="sub">Envías <b>6 mensajes al día</b> desde tu teléfono, y te los damos listos. Sin inversión ni experiencia: solo <b>responsabilidad y constancia</b>.</p>
+      <h1>¡Genera entre <span class="monto">15 y 60 USD</span> al mes con solo <span class="hora">1 hora al día</span>!</h1>
+      <p class="sub">Envías <b>3 mensajes al día</b> desde tu teléfono, y te los damos listos. Sin inversión ni experiencia: solo <b>responsabilidad y constancia</b>.</p>
 
       <a class="cta" href="https://chat.whatsapp.com/C1FRFqTowrd1bjHnhnset9" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.06 24l1.68-6.16A11.9 11.9 0 010 11.93C0 5.35 5.35 0 11.93 0a11.86 11.86 0 018.44 3.5 11.82 11.82 0 013.49 8.44c0 6.58-5.35 11.93-11.93 11.93a11.9 11.9 0 01-5.7-1.45L.06 24zM6.6 20.2c1.63.97 3.19 1.55 5.25 1.55 5.46 0 9.91-4.44 9.91-9.9 0-5.47-4.45-9.91-9.91-9.91S1.95 6.38 1.95 11.85c0 2.17.64 3.79 1.7 5.48l-.99 3.63 3.94-.76zm11.28-5.6c-.07-.12-.27-.2-.57-.35-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41z"/></svg>Unirme al grupo gratis</a>
       <div class="cta-nota">
@@ -292,7 +306,7 @@ footer a{color:inherit}
       </div>
     </div>
 
-    <figure class="demo" aria-label="Ejemplo de cómo se ve tu día: una lista de 6 mensajes listos que vas enviando">
+    <figure class="demo" aria-label="Ejemplo de tu día: 3 mensajes de seguimiento ya escritos que vas enviando uno por uno">
       <div class="foto" aria-hidden="true">
         <img src="img/chica.webp" alt="" width="640" height="800" loading="eager" decoding="async">
         <span class="foto-chip"><i></i>Desde tu casa</span>
@@ -301,21 +315,27 @@ footer a{color:inherit}
         <div class="tel">
           <div class="pantalla">
             <div class="app-top">
-              <div class="fila"><b class="tt">Mensajes de hoy</b><span class="ej">EJEMPLO</span></div>
-              <div class="prog"><i id="prog"></i></div>
-              <div class="cuenta" id="cuenta">0 de 6 enviados</div>
+              <div class="fila"><b class="tt">Seguimientos de hoy</b><span class="ej">EJEMPLO</span></div>
+              <div class="prog" id="prog"><i></i><i></i><i></i></div>
+              <div class="cuenta"><span id="cuenta">0 de 3 enviados</span><span>Mensajes ya escritos</span></div>
             </div>
             <ul class="lista" id="lista">
-              <li><span class="av" style="background:#e1062c">CM</span><span class="txt"><b>Carlos M.</b><small>Listo para enviar</small></span><span class="estado"><span class="env">Enviar</span><span class="ok">Enviado ✓✓</span></span></li>
-              <li><span class="av" style="background:#0b2c8c">LR</span><span class="txt"><b>Lucía R.</b><small>Listo para enviar</small></span><span class="estado"><span class="env">Enviar</span><span class="ok">Enviado ✓✓</span></span></li>
-              <li><span class="av" style="background:#9a6a00">JP</span><span class="txt"><b>Javier P.</b><small>Listo para enviar</small></span><span class="estado"><span class="env">Enviar</span><span class="ok">Enviado ✓✓</span></span></li>
-              <li><span class="av" style="background:#0c6b34">AG</span><span class="txt"><b>Andrea G.</b><small>Listo para enviar</small></span><span class="estado"><span class="env">Enviar</span><span class="ok">Enviado ✓✓</span></span></li>
-              <li><span class="av" style="background:#7a2bd1">MS</span><span class="txt"><b>Martín S.</b><small>Listo para enviar</small></span><span class="estado"><span class="env">Enviar</span><span class="ok">Enviado ✓✓</span></span></li>
-              <li><span class="av" style="background:#b3261e">DV</span><span class="txt"><b>Daniela V.</b><small>Listo para enviar</small></span><span class="estado"><span class="env">Enviar</span><span class="ok">Enviado ✓✓</span></span></li>
+              <li>
+                <div class="ct"><span class="av" style="background:#e1062c">CM</span><span class="txt"><b>Carlos M.</b><small>Seguimiento · día 2</small></span><span class="estado"><span class="env">Enviar</span><span class="ok">Enviado</span></span></div>
+                <p class="burbuja">¡Hola, Carlos! ¿Pudiste ver lo que te pasé ayer?<span class="meta">18:02<svg class="vistos" viewBox="0 0 18 11"><path d="M1 6l3.2 3.2L11 2.2M7.4 8.6l.6.6L15 2.2"/></svg></span></p>
+              </li>
+              <li>
+                <div class="ct"><span class="av" style="background:#0b2c8c">LR</span><span class="txt"><b>Lucía R.</b><small>Seguimiento · día 3</small></span><span class="estado"><span class="env">Enviar</span><span class="ok">Enviado</span></span></div>
+                <p class="burbuja">Buenas, Lucía. Cualquier duda que tengas, aquí estoy.<span class="meta">18:05<svg class="vistos" viewBox="0 0 18 11"><path d="M1 6l3.2 3.2L11 2.2M7.4 8.6l.6.6L15 2.2"/></svg></span></p>
+              </li>
+              <li>
+                <div class="ct"><span class="av" style="background:#9a6a00">JP</span><span class="txt"><b>Javier P.</b><small>Seguimiento · día 1</small></span><span class="estado"><span class="env">Enviar</span><span class="ok">Enviado</span></span></div>
+                <p class="burbuja">Hola, Javier. ¿Te explico cómo empezar? Es rapidito.<span class="meta">18:09<svg class="vistos" viewBox="0 0 18 11"><path d="M1 6l3.2 3.2L11 2.2M7.4 8.6l.6.6L15 2.2"/></svg></span></p>
+              </li>
             </ul>
             <div class="toast" id="toast">
               <span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
-              <span><b>¡Chévere! Listo por hoy</b><small>Mañana repites y sigues sumando</small></span>
+              <span><b>¡Chévere! Listo por hoy</b><small>3 de 3 seguimientos enviados</small></span>
             </div>
           </div>
         </div>
@@ -328,7 +348,7 @@ footer a{color:inherit}
   <ul class="cont">
     <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9.5"/></svg><span><b>Sin inversión inicial</b><small>No pagas nada para entrar</small></span></li>
     <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span><b>Desde tu teléfono</b><small>Solo necesitas WhatsApp</small></span></li>
-    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h10M4 17.5h7"/></svg><span><b>6 mensajes al día</b><small>Te los damos ya escritos</small></span></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h10M4 17.5h7"/></svg><span><b>3 mensajes al día</b><small>Te los damos ya escritos</small></span></li>
     <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span><b>1 hora al día</b><small>Con constancia, cada día</small></span></li>
   </ul>
 </div>
@@ -342,7 +362,7 @@ footer a{color:inherit}
       <ol class="pasos">
         <li class="rev"><h3>Únete al grupo</h3><p>Toca el botón verde y entra al grupo de WhatsApp de la Comunidad 463. No cuesta nada.</p></li>
         <li class="rev"><h3>Recibe tus mensajes listos</h3><p>Cada día te pasamos a quién escribirle y el mensaje ya escrito. Copias, pegas y listo.</p></li>
-        <li class="rev"><h3>Envía tus 6 mensajes</h3><p>Desde tu teléfono, en tu hora del día. Lo importante es no saltarte días.</p></li>
+        <li class="rev"><h3>Envía tus 3 mensajes</h3><p>Desde tu teléfono, en tu hora del día. Lo importante es no saltarte días.</p></li>
         <li class="rev"><h3>Cobra por tus resultados</h3><p>Cada persona que se activa con tu código te suma comisión. Si le echas pichón todos los días, vas sumando más.</p></li>
       </ol>
       <a class="cta pasos-cta rev" href="https://chat.whatsapp.com/C1FRFqTowrd1bjHnhnset9" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.06 24l1.68-6.16A11.9 11.9 0 010 11.93C0 5.35 5.35 0 11.93 0a11.86 11.86 0 018.44 3.5 11.82 11.82 0 013.49 8.44c0 6.58-5.35 11.93-11.93 11.93a11.9 11.9 0 01-5.7-1.45L.06 24zM6.6 20.2c1.63.97 3.19 1.55 5.25 1.55 5.46 0 9.91-4.44 9.91-9.9 0-5.47-4.45-9.91-9.91-9.91S1.95 6.38 1.95 11.85c0 2.17.64 3.79 1.7 5.48l-.99 3.63 3.94-.76zm11.28-5.6c-.07-.12-.27-.2-.57-.35-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41z"/></svg>¡Me anoto!</a>
@@ -395,7 +415,7 @@ footer a{color:inherit}
       <div class="escalera rev">
         <div class="escalon"><span class="n">Paso 1</span><b>Arrancas</b><span class="m">15 USD<small>al mes</small></span><small>Tu hora de cada día</small></div>
         <div class="escalon"><span class="n">Paso 2</span><b>Le agarras el golpe</b><small>Tu hora ya es rutina</small></div>
-        <div class="escalon"><span class="n">Paso 3</span><b>Escalas</b><span class="m">100 USD<small>al mes</small></span><small>Más constancia, más resultados</small></div>
+        <div class="escalon"><span class="n">Paso 3</span><b>Escalas</b><span class="m">60 USD<small>al mes</small></span><small>Más constancia, más resultados</small></div>
       </div>
       <p class="aviso rev">Montos de referencia. Lo que generas depende de tu actividad y tus resultados.</p>
     </div>
@@ -439,25 +459,31 @@ footer a{color:inherit}
   document.documentElement.classList.add("js");
   var quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // demo del telefono: los mensajes se van enviando uno por uno
+  // phone demo: each follow-up is highlighted, then sent, one by one
   var filas = document.querySelectorAll("#lista li");
-  var prog = document.getElementById("prog");
+  var tramos = document.querySelectorAll("#prog i");
   var cuenta = document.getElementById("cuenta");
   var toast = document.getElementById("toast");
-  function pintar(n){
-    filas.forEach(function(li, i){ li.classList.toggle("hecho", i < n); });
-    prog.style.transform = "scaleX(" + (n / filas.length) + ")";
-    cuenta.textContent = n + " de " + filas.length + " enviados";
-    toast.classList.toggle("ver", n === filas.length);
+  var total = filas.length;
+  function pintar(enviados, activo){
+    filas.forEach(function(li, i){
+      li.classList.toggle("hecho", i < enviados);
+      li.classList.toggle("activo", i === activo);
+    });
+    tramos.forEach(function(t, i){ t.classList.toggle("lleno", i < enviados); });
+    cuenta.textContent = enviados + " de " + total + " enviados";
+    toast.classList.toggle("ver", enviados === total);
   }
-  if (quieto) { pintar(filas.length); }
+  if (quieto) { pintar(total, -1); }
   else {
-    var paso = 0;
-    pintar(0);
-    setInterval(function(){
-      paso = paso >= filas.length + 3 ? 0 : paso + 1;
-      pintar(Math.min(paso, filas.length));
-    }, 1100);
+    // even step: highlight the next one; odd step: send it; then hold and restart
+    var paso = 0, ultimo = 2 * total + 3;
+    var mostrar = function(){
+      var activo = (paso % 2 === 0 && paso / 2 < total) ? paso / 2 : -1;
+      pintar(Math.min(total, Math.floor((paso + 1) / 2)), activo);
+    };
+    mostrar();
+    setInterval(function(){ paso = paso >= ultimo ? 0 : paso + 1; mostrar(); }, 1000);
   }
 
   // aparicion suave al scrollear
